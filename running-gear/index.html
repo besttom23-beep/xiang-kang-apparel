@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running Gear | Custom club singlets, tees and shorts | XK Apparel 祥康制衣</title>
+<meta name="description" content="Explore custom running gear from XK Apparel. Choose race singlets, training tees, shorts and winter layers, preview your club name and request a sample.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#172b25">
+<link rel="stylesheet" href="../shared.css?v=run1">
+<link rel="stylesheet" href="running.css">
+<link rel="preload" href="images/track.webp" as="image">
+<script defer src="range.js"></script>
+<script defer src="running.js"></script>
+</head>
+<body class="xk-range">
+<a class="skip" href="#range">Skip to styles</a>
+<nav class="xk-switch" aria-label="Apparel ranges">
+ <a class="xk-home" href="../">XK Apparel and Clothing Company <span lang="zh">祥康制衣</span></a>
+ <div class="xk-choices"><a class="xk-choice xk-kids" href="../kids/">Kidswear</a><a class="xk-choice xk-active" href="../active/">Active &amp; Casual</a><a class="xk-choice xk-run" href="./" aria-current="page">Running Gear</a></div>
+</nav>
+<main>
+ <section class="track" aria-labelledby="title">
+  <img src="images/track.webp" alt="Two runners training in red mesh and white singlets, a campaign concept" width="2021" height="778" fetchpriority="high">
+  <div class="cover">
+   <h1 id="title">Running Gear</h1>
+   <p>Custom race and training kit for running clubs.</p>
+   <div class="actions"><a class="primary white" href="#club">Customise club kit</a><a class="pdf" href="XK_Running_Gear.pdf" download>Collection PDF</a></div>
+  </div>
+ </section>
+ <section id="range" aria-label="Running gear catalogue">
+  <div class="rail">
+   <div class="tabs" role="group" aria-label="Garment type">
+    <button data-part="All" aria-pressed="true">All styles <span id="total">12</span></button>
+    <button data-part="Tops" aria-pressed="false">Tops</button>
+    <button data-part="Bottoms" aria-pressed="false">Bottoms</button>
+   </div>
+   <div class="season">
+    <label class="chooser">
+     <select aria-label="Filter by season" id="season">
+      <option value="All">All seasons</option><option>Summer</option><option>Winter</option>
+     </select>
+     <svg aria-hidden="true" width="14" height="10" viewBox="0 0 14 10"><path d="M1 2l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </label>
+    <a href="#brief" id="kit"><svg aria-hidden="true" width="17" height="20" viewBox="0 0 17 20"><path d="M2 1.6H15V18L8.5 13.9 2 18Z" stroke="currentColor" stroke-width="1.55" fill="none"/></svg>My kit <span id="kitnum">(0)</span></a>
+   </div>
+  </div>
+  <p class="sr" id="filterStatus" role="status"></p>
+  <div class="lineup" id="styles"></div>
+  <noscript><p>Enable JavaScript for the catalogue and print preview. For a running kit enquiry please contact <a href="mailto:besttom23@gmail.com">besttom23@gmail.com</a>.</p></noscript>
+  <p class="note">All running images are AI-generated design concepts. We confirm the fabric, fit, colours and finishes with you on a physical sample.</p>
+ </section>
+ <section id="club" aria-labelledby="clubhead">
+  <div class="preview">
+   <img src="images/club-singlet.webp" width="1254" height="1254" alt="Print placement on the back of a red mesh singlet" loading="lazy">
+   <svg viewBox="0 0 600 600" width="600" height="600" aria-hidden="true"><text x="300" y="205" id="print" text-anchor="middle" fill="#fff"></text></svg>
+  </div>
+  <div class="custom">
+   <span class="kicker">Club customisation</span>
+   <h2 id="clubhead">Your club singlet</h2>
+   <p>See how your club name sits across the back of the race singlet. Choose your colours and sponsor positions before sampling.</p>
+   <label for="clubname">Club name</label>
+   <input id="clubname" type="text" maxlength="42" placeholder="Enter your club name" autocomplete="organization" form="brief">
+   <fieldset><legend>Print colour</legend><div class="inks">
+    <label><input type="radio" name="ink" value="White" checked><span style="--ink:#fff"></span>White</label>
+    <label><input type="radio" name="ink" value="Black"><span style="--ink:#151715"></span>Black</label>
+    <label><input type="radio" name="ink" value="Cream"><span style="--ink:#f7dfa7"></span>Cream</label>
+   </div></fieldset>
+   <div class="options"><button class="primary" data-add="01" id="customAdd">Add singlet to kit</button><a class="line" id="customQuote" href="#brief">Request a quote</a></div>
+   <p class="fine">Placement preview for XK-R01. Final artwork is agreed with your club.</p>
+  </div>
+ </section>
+ <section class="enquiry" aria-label="Custom kit enquiries">
+  <div class="how">
+   <h2>Club orders</h2>
+   <dl class="terms">
+    <div><dt>Sample</dt><dd>From 1 piece<br><small>Typically 2–3 weeks</small></dd></div>
+    <div><dt>Bulk order</dt><dd>From 300 pieces per colour<br><small>Mixed sizes welcome</small></dd></div>
+    <div><dt>Production</dt><dd>Typically 3–6 weeks<br><small>After approvals, plus delivery</small></dd></div>
+   </dl>
+   <p class="more">Our team in Guangdong can help with fabric sourcing, screen and digital printing, embroidery and freight to your club.</p>
+   <address>Tom Zhang<br><a href="mailto:besttom23@gmail.com">besttom23@gmail.com</a><br><a href="tel:+8613522939232">+86 135 2293 9232</a></address>
+  </div>
+  <form id="brief">
+   <div class="subhead"><h3>My kit</h3><a class="line" href="#range">Browse styles</a></div>
+   <div id="chosen"></div>
+   <div class="fields">
+    <label>Enquiry type<span class="chooser"><select id="intent"><option>Sample request</option><option>Bulk quote</option><option>Discuss a design</option></select><svg aria-hidden="true" width="14" height="10" viewBox="0 0 14 10"><path d="M1 2l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></span></label>
+    <label>Pieces per colour<input type="number" min="1" step="1" placeholder="1" id="qty" max="9999999"></label>
+    <label>Club colours<input id="colours" maxlength="70" placeholder="e.g. navy and white"></label>
+    <label>Delivery location<input id="where" maxlength="120" placeholder="City, postcode, country"></label>
+   </div>
+   <p id="qtyhint" class="fine" role="status"></p>
+   <label>Project notes<textarea id="notes" rows="3" maxlength="600" placeholder="Size mix, artwork positions, event date or questions"></textarea></label>
+   <div class="options"><button type="submit" class="primary">Prepare email</button><button type="button" id="copy" class="line">Copy enquiry</button></div>
+   <p class="fine">Review and send the draft in your email app. You can attach artwork there. This page does not submit your details.</p>
+   <p id="response" role="status"></p>
+   <textarea id="fallback" rows="8" hidden readonly aria-label="Copy your enquiry"></textarea>
+  </form>
+ </section>
+</main>
+<footer><a href="../"><strong>XK Apparel</strong> <span lang="zh">祥康制衣</span></a><a href="../#production">Our factory</a><a href="#range">Running Gear</a><a href="mailto:besttom23@gmail.com">Contact XK</a></footer>
+<dialog id="detail" aria-labelledby="itemTitle">
+ <button type="button" class="close" aria-label="Close style details">×</button>
+ <div class="detailWrap">
+  <img id="detailimage" alt="">
+  <div class="detailCopy">
+   <p class="kicker" id="ref"></p>
+   <h2 id="itemTitle"></h2>
+   <p id="description"></p>
+   <dl class="spec"></dl>
+   <button class="primary" id="additem"></button>
+   <a class="line" href="#brief" id="quote">Enquire about this style</a>
+   <p class="fine">Design concept. We’ll confirm specifications at sampling.</p>
+  </div>
+ </div>
+</dialog>
+<p id="announce" role="status"></p>
+</body>
+</html>
